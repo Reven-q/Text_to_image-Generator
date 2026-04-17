@@ -1,0 +1,20 @@
+{
+  "name": "puter-image-generator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@heyputer/puter.js": "latest",
+    "bcryptjs": "3.0.2",
+    "jose": "6.1.0",
+    "mongodb": "6.19.0",
+    "next": "15.5.9",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  }
+}
